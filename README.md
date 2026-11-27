@@ -10,12 +10,15 @@ Reading group on Sustainable Machine Learning and ICT. We discuss papers every o
 ---
 ## Upcoming Meetings
 
-### Meeting-51: 26/11/2026
-* [Ehsan Yousefzadeh-Asl-Miandoab](https://scholar.google.com/citations?user=O5MxgCEAAAAJ) presented _AEGIS: Runtime-Guided GPU Collocation for Multi-Tenant Deep Learning Training_
-* [Paper](https://arxiv.org/abs/2508.19073)
+### Meeting-52: 07/01/2027
+* TBA
 
 ---
 ## Past Meetings
+
+### Meeting-51: 26/11/2026
+* [Ehsan Yousefzadeh-Asl-Miandoab](https://scholar.google.com/citations?user=O5MxgCEAAAAJ) presented _AEGIS: Runtime-Guided GPU Collocation for Multi-Tenant Deep Learning Training_
+* [Paper](https://arxiv.org/abs/2508.19073)
 
 ### Meeting-50: 12/11/2026
 * [Anushka Kulkarni](https://liu.se/en/employee/anuku23) presented _Git Re-Basin: Merging Models modulo Permutation Symmetries_
